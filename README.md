@@ -5,7 +5,7 @@
 ## 发给 Dot 的开工话术（直接复制）
 
 ```
-拉取仓库 <仓库 URL 占位>，按 SKILL.md 做人间变量下一期，选题方向：____（可空）
+拉取仓库 https://github.com/01-ZiiBU/renjian-bianliang，按 SKILL.md 做人间变量下一期，选题方向：____（可空）
 配乐已随这条消息上传，请放到本期工程的 起步工程/素材/ 下，文件名 Chaikovsky - Anthony El Mejor.m4a。
 没人回话时按 SKILL.md 的默认做法往下做，交付说明里列出替我做了哪些决定。
 ```
