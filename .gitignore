@@ -1,0 +1,12 @@
+node_modules/
+输出/
+_缓存/
+本期/
+*.mp4
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.flac
+*.tar.gz
+.DS_Store

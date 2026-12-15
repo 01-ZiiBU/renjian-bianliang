@@ -1,0 +1,14 @@
+{
+  "name": "renjian-bianliang-qibu",
+  "private": true,
+  "type": "module",
+  "description": "人间变量 起步工程：逐帧 Canvas 渲染 + ffmpeg 出片",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "表": "node 渲染.mjs 表",
+    "演示": "bash 出片.sh 演示 720"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1"
+  }
+}
